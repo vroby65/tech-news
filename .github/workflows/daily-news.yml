@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - "docs/archive/**"
+      - "docs/games.html"
       - ".github/workflows/daily-news.yml"
 
 permissions:
@@ -47,7 +48,7 @@ jobs:
           )
           nav = (
               '<nav class="archive" aria-label="Edizioni recenti">'
-              f'<strong>Archivio:</strong> {links}</nav>'
+              f'<a href="games.html">🎮 Gioco del giorno</a> · <strong>Archivio:</strong> {links}</nav>'
           )
           html, matches = re.subn(
               r'<nav\b[^>]*>.*?</nav>',
